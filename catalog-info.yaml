@@ -1,0 +1,12 @@
+apiVersion: harness.io/v1
+kind: Component
+type: service
+identifier: null
+name: null
+owner: null
+spec:
+  lifecycle: experimental
+metadata:
+  description: null
+  annotations:
+    backstage.io/techdocs-ref: dir:.
