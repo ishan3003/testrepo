@@ -1,0 +1,12 @@
+apiVersion: harness.io/v1
+kind: Group
+type: team
+identifier: GoIbibo_GitX
+name: GoIbibo GitX
+spec:
+  lifecycle: ''
+  parent: group:account/GoMMT
+  members: []
+metadata:
+  tags:
+  - goibibo
